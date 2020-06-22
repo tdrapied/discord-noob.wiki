@@ -11,6 +11,7 @@ new Noob.Client({
 
 ```
 In any of the YAML files that set up the events, each entry can accept a list of checks that are supposed to set the conditions when the script will be actually executed.
+
 Checks can accept options and those have to be placed in the **options** object of the entry, inside an object with the same name as the check, here's an example with the Commands:
 ```YML
 command:
