@@ -1,0 +1,1 @@
+Here's a list of the Checks included with the module, they don't need to be added to the Checks folder and can be overriden by a custom Check placed on that folder:
