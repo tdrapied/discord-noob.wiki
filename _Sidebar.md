@@ -12,3 +12,4 @@
     * [**Default Scripts**](https://github.com/AH-REM/discord-noob/wiki/Default-Scripts)
     * [**Creating custom Scripts**](https://github.com/AH-REM/discord-noob/wiki/Creating-custom-Scripts)
 * [**Slugs**](https://github.com/AH-REM/discord-noob/wiki/Slugs)
+* [**Creating custom Modules**](https://github.com/AH-REM/discord-noob/wiki/Creating-custom-Modules)
