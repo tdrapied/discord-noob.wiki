@@ -2,7 +2,7 @@
 
 # Event Emitters
 
-The different events that the regular Discord Client emits and handles with Client.on *(cf. https://discord.js.org/#/docs/main/stable/class/Client)* are fully supported by this frame work through a single interface, the `eventEmitter`, that is defined as follows:
+The different events that the regular Discord Client emits and handles with Client.on *(cf. https://discord.js.org/#/docs/main/stable/class/Client)* are fully supported by this framework through a single interface, the `eventEmitter`, that is defined as follows:
 ```javascript
     {event : string,        // Name of the event, used to handle it differently depending on the event that calls it.
      eventArgs : Any[],     // An Array with the arguments that the event would usually give (ex. `messageReaction, user` for *messageReactionAdd*)
@@ -10,6 +10,8 @@ The different events that the regular Discord Client emits and handles with Clie
      arguments : string[]}  // In a command, the arguments the the user provided. 
 ```
 *Note: An additional event "command" has been added to differentiate a regular message event and a command that sometimes expects other arguments*
+
+This allows the developers to support with a single module a range of events, and ultimately allow the framework user to choose how they will use them.
 
 The developers creating modules should try to support as many events as possible, to avoid having the same name several times but for different events, as long as that specific Check/Script/Slug makes any sense with it and to send a `console.error` if an unexpected event was received.
 
