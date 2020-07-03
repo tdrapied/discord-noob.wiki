@@ -5,9 +5,9 @@
 The different events that the regular Discord Client emits and handles with Client.on *(cf. https://discord.js.org/#/docs/main/stable/class/Client)* are fully supported by this framework through a single interface, the `eventEmitter`, that is defined as follows:
 ```javascript
     {event : string,        // Name of the event, used to handle it differently depending on the event that calls it.
-     eventArgs : Any[],     // An Array with the arguments that the event would usually give (ex. `messageReaction, user` for *messageReactionAdd*)
+     eventArgs : Any[],     // An Array with the arguments that the event would usually give, ex. (messageReaction, user) for "messageReactionAdd"
      client : Noob.Client,  // The Client that emitted this event
-     arguments : string[]}  // In a command, the arguments the the user provided. 
+     arguments : string[]}  // In a command, the arguments that the user provided. 
 ```
 *Note: An additional event "command" has been added to differentiate a regular message event and a command that sometimes expects other arguments*
 
