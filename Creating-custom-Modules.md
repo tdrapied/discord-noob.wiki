@@ -13,7 +13,29 @@ The different events that the regular Discord Client emits and handles with Clie
 
 This allows the developers to support with a single module a range of events, and ultimately allow the framework user to choose how they will use them.
 
-The developers creating modules should try to support as many events as possible, to avoid having the same name several times but for different events, as long as that specific Check/Script/Slug makes any sense with it and to send a `console.error` if an unexpected event was received.
+The developers creating modules should try to support as many events as possible, to avoid having the same name several times but for different events, as long as that specific Check/Script/Slug makes any sense with it and to send a `console.error` if an unexpected event was received. Some utilities have been left at your disposal to make handling different event easier:
+
+## Converters
+Mostly used in commands and options, they take an `eventEmitter` and an identifier of a Discord object (name, id, tag, mention, ...) and returns the object, here's an example of usage:
+```js
+const { Converters } = require('discord-noob');
+
+let role = Converters.role(eventEmitter, options.role);
+
+if (role) console.log(role.id);
+```
+The current supported objects are roles, channels, guilds and user/members.
+
+## Extractors
+Recommended to be used as often as possible, returns a Discord object from an eventEmitter, no matter the event it is (as long as you can get that object from that event somehow). This makes making modules compatible with as many events as possible easier , here's an example of usage:
+```js
+const { Extracors } = require('discord-noob');
+
+let author = Extractors.member(eventEmitter);
+
+if (author) console.log(`The user ${author} caused the event ${eventEmitter.event}.`);
+```
+The current supported objects are members, users, guilds and channels.
 
 # Checks
 
