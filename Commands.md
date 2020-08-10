@@ -24,7 +24,7 @@ command_name:
 Some advanced scripts may ask for other options, for example the [default help script](https://github.com/AH-REM/discord-noob/wiki/Default-Scripts#help).
 ## Argument parsing
 A message sent by a user will be automatically parsed, and if the first word (or words for [Groups](https://github.com/AH-REM/discord-noob/wiki/Groups)) fits one of the names or aliases set up by the YAML file, the [checks](https://github.com/AH-REM/discord-noob/wiki/Checks) will be performed, the [script](https://github.com/AH-REM/discord-noob/wiki/Scripts) will be executed and the rest of the arguments will be sent to the [script](https://github.com/AH-REM/discord-noob/wiki/Scripts) properly separated.
-By default each whitespace marks the beginning of a new argument, unless it's between quotations *("word word")* or it's escaped with a backslash (\). Since those are treated as special characters, you'll need to escape them to be able to use them normally (*\\O/* will become *\O/*).
+By default each whitespace marks the beginning of a new argument, unless it's between quotations *("word word")* or it's escaped with a backslash (\\). Since those are treated as special characters, you'll need to escape them to be able to use them normally (*\\\\O/* will become *\\O/*).
 ## Argument count restriction
 Some commands may require the amount of arguments provided to be in a certain range, this restriction is natively supported (disabled by default) using certain options in the **options** setting:
 * **definedArgCount** (boolean) : If this restriction is enabled, false by default.
