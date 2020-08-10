@@ -17,7 +17,7 @@ action_name:
 ```
 ## Action settings
 * **script** (string) : Name of the [script](https://github.com/AH-REM/discord-noob/wiki/Scripts) that will be called by the action.
-* **event** (string) : Name of the [event](https://github.com/AH-REM/discord-noob/wiki/Events) that will trigger the action.
+* **event** (string | string[]) : Name of the [event](https://github.com/AH-REM/discord-noob/wiki/Events) or list of events that will trigger the action.
 * **checks** (string[]) : List of the [checks](https://github.com/AH-REM/discord-noob/wiki/Checks) that need to be validated before the [script](https://github.com/AH-REM/discord-noob/wiki/Scripts) is executed.
 * **options** (Object) : Object storing the options for the script and the checks.
 Some advanced scripts/checks may ask for other settings, more info in their description.
