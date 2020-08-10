@@ -1,7 +1,7 @@
 Actions represent an "action" that the bot will perform after a certain event is triggered, their set up has been simplified by this project to be easily understood and configured but still allow more complex and specific actions to be made.
 
 ## Usage
-Actions are set up in a YAML file, to tell the bot to load that file you simply have to add this line before the start line. 
+Actions are set up in a YAML file, to tell the bot to load that file you simply have to add this line before the start line, if a path to a folder is given, all the files in that folder will be loaded, so you can separate the actions in files to keep it in order and only have to write one loading line:
 ```js
 const noob = new Noob.Client({(...)});
 (...)
