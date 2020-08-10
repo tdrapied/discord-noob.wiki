@@ -1,6 +1,9 @@
 # Discord-noob
 
 * [**Home**](https://github.com/AH-REM/discord-noob/wiki)
+* [**Getting Started**](https://github.com/AH-REM/discord-noob/wiki/Getting-Started)
+* [**Client**](https://github.com/AH-REM/discord-noob/wiki/Client)
+* [**YAML**](https://github.com/AH-REM/discord-noob/wiki/YAML)
 * [**Actions**](https://github.com/AH-REM/discord-noob/wiki/Actions)
 * [**Commands**](https://github.com/AH-REM/discord-noob/wiki/Commands)
     * [**Groups**](https://github.com/AH-REM/discord-noob/wiki/Groups)
@@ -10,4 +13,5 @@
 * [**Scripts**](https://github.com/AH-REM/discord-noob/wiki/Scripts)
     * [**Default Scripts**](https://github.com/AH-REM/discord-noob/wiki/Default-Scripts)
 * [**Slugs**](https://github.com/AH-REM/discord-noob/wiki/Slugs)
+    * [**Default Slugs**](https://github.com/AH-REM/discord-noob/wiki/Default-Slugs)
 * [**Creating custom Modules**](https://github.com/AH-REM/discord-noob/wiki/Creating-custom-Modules)
