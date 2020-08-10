@@ -1,6 +1,6 @@
 YAML can be seen as a way of writing data that the computer (discord-noob in this case) can analyse and read properly, and here's a small tutorial on how to write in that format.
 
-Example files can be found [here](https://github.com/AH-REM/discord-noob/tree/master/test), those ending with a .yml, 
+Example files can be found [here](https://github.com/AH-REM/discord-noob/tree/master/test), those ending with a .yml.
 
 *This tutorial is based on [this one](https://learnxinyminutes.com/docs/yaml/), this tutorial is quite simplified so if you are curious check the original one.*
 
