@@ -1,7 +1,7 @@
 Commands are user messages that expect a specific response from the bot, their set up has been simplified by this project to be easily understood and configured but still allow more complex and specific commands to be made.
 
 ## Usage
-Commands are set up in a YAML file, to tell the bot to load that file you simply have to add this line before the start line. 
+Commands are set up in a YAML file, to tell the bot to load that file you simply have to add this line before the start line. If a path to a folder is given, all the files in that folder will be loaded, so you can separate the commands in files to keep it in order and only have to write one loading line: 
 ```js
 const noob = new Noob.Client({(...)});
 (...)
