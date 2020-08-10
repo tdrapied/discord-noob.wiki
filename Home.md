@@ -1,1 +1,3 @@
-Welcome to the discord-noob wiki!
+The aim of this project is to allow people without any technical knowledge to be able to create their own highly customizable bots by using easy to understand configuration files.
+
+Want to check it out? Follow the [starting guide](https://github.com/AH-REM/discord-noob/wiki/Getting-Started) or have an example of a functional bot on [bot folder](https://github.com/AH-REM/discord-noob/tree/master/test) .
