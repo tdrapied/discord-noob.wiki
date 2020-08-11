@@ -1,7 +1,7 @@
 Actions represent an "action" that the bot will perform after a certain event is triggered, their set up has been simplified by this project to be easily understood and configured but still allow more complex and specific actions to be made.
 
 ## Usage
-Actions are set up in a YAML file, to tell the bot to load that file you simply have to add this line before the start line, if a path to a folder is given, all the files in that folder will be loaded, so you can separate the actions in files to keep it in order and only have to write one loading line:
+Actions are set up in a [YAML](https://github.com/AH-REM/discord-noob/wiki/YAML) file, to tell the bot to load that file you simply have to add this line before the start line in the `index.js`, if a path to a folder is given, all the files in that folder will be loaded, so you can separate the actions in files to keep it in order and only have to write one loading line:
 ```js
 const noob = new Noob.Client({(...)});
 (...)
@@ -19,5 +19,5 @@ action_name:
 * **script** (string) : Name of the [script](https://github.com/AH-REM/discord-noob/wiki/Scripts) that will be called by the action.
 * **event** (string | string[]) : Name of the [event](https://github.com/AH-REM/discord-noob/wiki/Events) or list of events that will trigger the action.
 * **checks** (string[]) : List of the [checks](https://github.com/AH-REM/discord-noob/wiki/Checks) that need to be validated before the [script](https://github.com/AH-REM/discord-noob/wiki/Scripts) is executed.
-* **options** (Object) : Object storing the options for the script and the checks.
-Some advanced scripts/checks may ask for other settings, more info in their description.
+* **options** (Map) : Map storing the options for the modules.
+Some advanced modules may ask for other settings, more info can be found in their description.
