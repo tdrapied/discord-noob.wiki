@@ -1,32 +1,67 @@
-Here's a list of the Checks included with the module, they don't need to be added to the Checks folder and can be overriden by a custom Check placed on that folder:
+Here's a list of the [Checks](https://github.com/AH-REM/discord-noob/wiki/Checks) included with the module, they don't need to be added to the Checks folder bur can be overriden by a custom Check placed on that folder:
 ##  guildOwner
 ### Description
-Only the owner of the guild can trigger this event.
+Only the owner of the guild will validate this check.
 ### Options
  * **onError** : The script that will be called if this check isn't validated.
 ### Compatible events
- * message
+ * command
+ * messages
+ * guildMembers
+ * voice
+ * invites
+ * bans (since the owner can't be banned this one will never be valid)
+ * reactions
 ##  inChannel
 ### Description
-This event can only be triggered in a specific channel.
+This check will only be validated in a specific channel.
 ### Options
  * **onError** : The script that will be called if this check isn't validated.
- * **channel** : The channel where this event will work, names or ids are accepted.
+ * **channel** : The channel or list of channels where this check will work, names or ids are accepted.
 ### Compatible events
- * message
+ * command
+ * messages
+ * voice
+ * channels
+ * invites
+ * reactions
 ##  inGuild
 ### Description
-Only someone with the given role can trigger this event.
+This check will only be validated in a specific guild.
 ### Options
  * **onError** : The script that will be called if this check isn't validated.
- * **guild** : The guild where this event will work, names or ids are accepted.
+ * **guild** : The guild where this check will work, names or ids are accepted.
 ### Compatible events
- * message
+ * command
+ * messages
+ * emoji
+ * guildMembers
+ * roles
+ * voice
+ * reactions
+ * guilds
+ * bans
 ##  hasRole
 ### Description
-Only someone with the given role can trigger this event.
+Only someone with the given role can validate this check.
 ### Options
  * **onError** : The script that will be called if this check isn't validated.
- * **role** : The role that's needed, names or ids are accepted.
+ * **role** : The role (or list of roles) that's needed, names or ids are accepted.
 ### Compatible events
- * message
+ * command
+ * messages
+ * voice
+ * guildMembers
+ * invites
+ * bans
+ * reactions
+##  contains
+### Description
+Verifies if the message contains word, phrase, unicode emote or [RegExp](https://en.wikipedia.org/wiki/Regular_expression), in the case of reactions it will check their name for guild ones and their unicode emote for the default ones.
+### Options
+ * **onError** : The script that will be called if this check isn't validated.
+ * **content** : The word, phrase, etc that needs to be present, a list can also be given if multiple things are accepted.
+### Compatible events
+ * command
+ * messages
+ * reactions
