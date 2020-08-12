@@ -3,7 +3,7 @@ Here's a list of the [Scripts](https://github.com/AH-REM/discord-noob/wiki/Scrip
 ##  ban
 ### Description
 As a command it'll ban the member provided as an argument, with a default reason or one provided.
-For any other event, it'll ban the user who emmited it (the user who sent a message, added a reaction, joined a voice channel, etc).
+For any other event, it'll ban the user who emmited it (the user who sent a message, added a reaction, joined a voice channel, etc). It's compatible with `moderationInfo` with the key "bans".
 ### Options
  * **reason** : The default reason for the ban.
  * **days** : The amount of days of messages that will be deleted from the banned user.
@@ -59,13 +59,75 @@ It'll send a message with the given content, if no channel is provided it'll be 
 ### Options
  * **channel** : The channel where the message will be sent, names or IDs are accepted.
  * **content** : The message that will be sent, can contain slugs. If a list is given instead one of the contents will be chosen randomly.
- * **raw** : If slugs shouldn't be used, true by default.
+ * **parse** : If slugs should be used, false by default.
  * **react** : Reaction (or list of reactions) that will be added to the message after it's sent, names/unicodes or ids are accepted.
 ### Compatible events
-** IF THE CHANNEL IS PROVIDED, ANY EVENT WILL WORK. OTHERWISE: **
+**IF THE CHANNEL IS PROVIDED, ANY EVENT WILL WORK. OTHERWISE:**
  * command
  * messages
  * voice
  * invites
  * reactions
  * channels
+##  moderationInfo
+### Description
+It'll send a message listing the moderation history (bans, warnings, tempbans, etc) of the user triggering the event or if it's a command a member can be provided as an argument.
+### Options
+ * **color** : The color of the bar next to the message, 0 by default (black).
+ * **enabled** : List of the "keys" of the moderation scripts that are enabled, those compatible should have it in their description, with their "key".
+ * **separator** : The text that will be used to separate different cases, "\n**----------**\n" by default.
+### Compatible events
+ * command
+ * messages
+ * guildMembers
+ * voice
+ * invites
+ * bans
+ * reactions
+##  reactionRole
+### Description
+For the provided message, if the provided reaction is added/removed the provided role will be added/removed.
+### Options
+ * **role** : The role that will be given/removed, names or IDs are accepted.
+### Compatible events
+ * reactions (`messageReactionAdd` to give roles, `messageReactionRemove` to remove them)
+##  console
+### Description
+It'll send a message on the console.
+### Options
+ * **content** : The message content.
+ * **parse** : If slugs should be used, false by default.
+### Compatible events
+**ANY EVENT**
+##  tempban
+### Description
+As a command it'll tempban the member provided as an argument, with a default reason/time or the ones provided.
+For any other event, it'll tempban the user who emmited it (the user who sent a message, added a reaction, joined a voice channel, etc). After the time provided the user will be unbanned. It's compatible with `moderationInfo` with the key "tempbans".
+### Options
+ * **reason** : The default reason for the ban.
+ * **days** : The amount of days of messages that will be deleted from the banned user.
+ * **time** : The time after which the user will be unbanned, they can have the form "X (seconds|minutes|hours|days)" or "Xs|m|h|d".
+### Compatible events
+ * command
+ * messages
+ * guildMembers
+ * voice
+ * invites
+ * bans
+ * reactions
+##  warn
+### Description
+As a command it'll warn the member provided as an argument, with a default reason or the one provided.
+For any other event, it'll warn the user who emmited it (the user who sent a message, added a reaction, joined a voice channel, etc). It's compatible with `moderationInfo` with the key "warns".
+### Options
+ * **reason** : The default reason for the ban.
+ * **days** : The amount of days of messages that will be deleted from the banned user.
+ * **time** : The time after which the user will be unbanned, they can have the form "X (seconds|minutes|hours|days)" or "Xs|m|h|d".
+### Compatible events
+ * command
+ * messages
+ * guildMembers
+ * voice
+ * invites
+ * bans
+ * reactions
