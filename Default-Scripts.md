@@ -122,7 +122,7 @@ For any other event, it'll warn the user who emmited it (the user who sent a mes
 ### Options
  * **reason** : The default reason for the ban.
  * **days** : The amount of days of messages that will be deleted from the banned user.
- * **time** : The time after which the user will be unbanned, they can have the form "X (seconds|minutes|hours|days)" or "Xs|m|h|d".
+ * **time** : The time after which the user will be unbanned, they can have the form "X (seconds|minutes|hours|days)" or "X(s|m|h|d)".
 ### Compatible events
  * command
  * messages
