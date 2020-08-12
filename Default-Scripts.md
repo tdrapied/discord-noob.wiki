@@ -53,16 +53,19 @@ Sends a message with the content of the event in the provided channel, useful to
  * **channel** : The channel where the logs will be sent, names or IDs are accepted.
 ### Compatible events
  * messages
-##  giveRole
+##  message
 ### Description
-It'll give a role to the user who triggered this event (executed the command, sent the message, added the reaction, joined the voice channel, etc).
+It'll send a message with the given content, if no channel is provided it'll be sent where the event was triggered.
 ### Options
- * **role** : The role that will be given, names or IDs are accepted.
+ * **channel** : The channel where the message will be sent, names or IDs are accepted.
+ * **content** : The message that will be sent, can contain slugs. If a list is given instead one of the contents will be chosen randomly.
+ * **raw** : If slugs shouldn't be used, true by default.
+ * **react** : Reaction (or list of reactions) that will be added to the message after it's sent, names/unicodes or ids are accepted.
 ### Compatible events
+** IF THE CHANNEL IS PROVIDED, ANY EVENT WILL WORK. OTHERWISE: **
  * command
  * messages
- * guildMembers
  * voice
  * invites
- * bans
  * reactions
+ * channels
