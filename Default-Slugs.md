@@ -23,3 +23,5 @@ Shows some information about the guilds this bot is in.
  * **name** : List with the names of all those guilds. `DEFAULT`
  * **id** : List with the ids of all those guilds.
  * **size** : The amount of guilds the bot is in.
+### Compatible events
+**ANY EVENT**
