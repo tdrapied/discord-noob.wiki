@@ -1,4 +1,4 @@
-Here's a list of the [Scripts](https://github.com/AH-REM/discord-noob/wiki/Scripts) included with the module, they don't need to be added to the Scripts folder bur can be overriden by a custom Script placed on that folder:
+Here's a list of the [Scripts](https://github.com/AH-REM/discord-noob/wiki/Scripts) included with `discord-noob`, they don't need to be added to the Scripts folder but can be overriden by a custom Script placed on that folder:
 *Remember that [Checks](https://github.com/AH-REM/discord-noob/wiki/Checks) can set the conditions when these would work so don't forget to check those out as well.*
 ##  ban
 ### Description
