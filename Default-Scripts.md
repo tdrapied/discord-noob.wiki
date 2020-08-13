@@ -76,6 +76,20 @@ It'll send a message listing the moderation history (bans, warnings, tempbans, e
  * **color** : The color of the bar next to the message, 0 by default (black).
  * **enabled** : List of the "keys" of the moderation scripts that are enabled, those compatible should have it in their description, with their "key".
  * **separator** : The text that will be used to separate different cases, "\n**----------**\n" by default.
+### For module developers
+This script will parse the data stored under the "moderation" [data](https://github.com/AH-REM/discord-noob/wiki/Creation-custom-Modules#clientdata) category. The data in that category has to be stored in this for:
+```js
+{guild_id:
+  {user_id:
+    {"moderationKey":
+      [ {DATA}
+      ]
+    }
+  }
+}
+```
+The data from `DATA` will be parsed and some of the values will be replaced with human readable info based on the property name:
+ * `date | expire` : will convert an epoch time into a human readable datetime.
 ### Compatible events
  * command
  * messages
