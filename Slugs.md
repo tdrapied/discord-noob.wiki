@@ -20,6 +20,6 @@ command:
   options:
     message:
       content: "This bot has already joined {guilds:size} guilds !!"  // This message now contains a slug, the slug is called guilds and argument is size
-      parse: true
+      parse: true                                                     // The option to enable slugs, it'll depend on the script so check its description
 ```
 The slugs arguments and what they show should be explained in their description.
