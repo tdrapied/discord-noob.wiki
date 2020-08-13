@@ -1,5 +1,5 @@
 Here's a list of the [Scripts](https://github.com/AH-REM/discord-noob/wiki/Scripts) included with the module, they don't need to be added to the Scripts folder bur can be overriden by a custom Script placed on that folder:
-*Remember that [Checks](https://github.com/AH-REM/discord-noob/wiki/Checks) can set the conditions when these would work so don't forget to check those out as well*
+*Remember that [Checks](https://github.com/AH-REM/discord-noob/wiki/Checks) can set the conditions when these would work so don't forget to check those out as well.*
 ##  ban
 ### Description
 As a command it'll ban the member provided as an argument, with a default reason or one provided.
@@ -77,7 +77,7 @@ It'll send a message listing the moderation history (bans, warnings, tempbans, e
  * **enabled** : List of the "keys" of the moderation scripts that are enabled, those compatible should have it in their description, with their "key".
  * **separator** : The text that will be used to separate different cases, "\n**----------**\n" by default.
 ### For module developers
-This script will parse the data stored under the "moderation" [data](https://github.com/AH-REM/discord-noob/wiki/Creation-custom-Modules#clientdata) category. The data in that category has to be stored in this for:
+This script will parse the data stored under the "moderation" [data](https://github.com/AH-REM/discord-noob/wiki/Creation-custom-Modules#clientdata) category. The data in that category has to be stored in this form:
 ```js
 {guild_id:
   {user_id:
